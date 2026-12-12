@@ -5,7 +5,7 @@ SCHEME="RepoRanger (Release)"
 APP_NAME="RepoRanger"
 KEYCHAIN_PROFILE="notary"
 
-SPARKLE_VERSION="2.9.0"
+SPARKLE_VERSION="2.10.1"
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 PROJECT_DIR="$(dirname "$SCRIPT_DIR")"
